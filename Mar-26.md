@@ -58,3 +58,19 @@ This is to say that wait or follow that won't close this operation like we used 
 
 ### ctrl t + ctrl z in nano
 If your run this in `nano`, the nano will run in background and return you to terminal
+
+### chmod
+This command is to edit the file or directory permission. This command follows a three digit number afterwards like `chmod 700 something.js`.
+- The digits are the sum of permissions:
+  * Read: for just viewing permission the value is 4
+  * Write: for editing the value is 2
+  * Execute: to execute the file the value is 1
++ The digits's positions refer to that the permission is for:
+   + First digit: it is for the owner
+   + Second digit: it is for groups
+   + Third digit: it is for other users
+
+So basically the `700` of the example refers that the owner can read, write and execute (4+2+1=7). But no group (0+0+0) or user other than the file or dir owner (0+0+0) can do anything.
+
+### pgrep
+This is to know any running process or app's PID (*aka Process ID*). `pgrep` name came from combining two commands `ps` & `grep`.
