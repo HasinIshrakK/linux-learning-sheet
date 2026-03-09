@@ -35,3 +35,26 @@ This isn't default. You may need to install it. It shows mostly the same as ```t
 
 ### dmesg -w
 ```sudo dmesg -w``` works more likely ```journalctl -f```. ```dmesg``` stands for Diagnostic messages and mainly messages from drivers.
+
+***
+
+### which
+This command searches for any executable files.
+
+### ```-a``` or ```-all```
+This command is useful for ```which``` to show all the executable files with the following name. [```which``` only shows the first result].
+
+### --skip-alias
+This is to skip aliases of the file you are searching.
+
+### type
+This is to know that what the following word is known as. Like if we alias something as a word and write that word after ```type```, it will show that the word is aliased.
+
+### whereis
+This command shows the binary, source file and man (_aka mannual_) pages for the following command.
+
+### -w
+This is to say that wait or follow that won't close this operation like we used in `dmesg -w`.
+
+### ctrl t + ctrl z in nano
+If your run this in `nano`, the nano will run in background and return you to terminal
