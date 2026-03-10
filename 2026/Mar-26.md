@@ -59,6 +59,8 @@ This is to say that wait or follow that won't close this operation like we used 
 ### ctrl t + ctrl z in nano
 If your run this in `nano`, the nano will run in background and return you to terminal
 
+---
+
 ### chmod
 This command is to edit the file or directory permission. This command follows a three digit number afterwards like `chmod 700 something.js`.
 - The digits are the sum of permissions:
