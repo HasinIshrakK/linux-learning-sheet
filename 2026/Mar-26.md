@@ -76,3 +76,13 @@ So basically the `700` of the example refers that the owner can read, write and 
 
 ### pgrep
 This is to know any running process or app's PID (*aka Process ID*). `pgrep` name came from combining two commands `ps` & `grep`.
+
+---
+
+### ps
+This stands for *proceess status*. It shows some statuses as follow:
+  - R: running or currently runnable
+  - S: sleeping- idle
+  - D: uninterruptible sleep- waiting for I/O and can't be interrupted by a signal
+  - Z: terminated, but the parent process is still holding onto it
+  - T: stopped
