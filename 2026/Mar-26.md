@@ -86,3 +86,19 @@ This stands for *proceess status*. It shows some statuses as follow:
   - D: uninterruptible sleep- waiting for I/O and can't be interrupted by a signal
   - Z: terminated, but the parent process is still holding onto it
   - T: stopped
+
+---
+
+### df
+This is basically *Disk Free*. And we run it as `df -h` where `-h` makes the numbers *Human-readable*.
+
+### du
+This is for *Disk Usage*. And don't run it without `-s`.
+
+### -sh
+This is the combination of `-s` & `-h`. `-s` is to make *summary* and `-h` is to make the numbers *Human-readable*.
+
+### `.` & `*`
+`.` is to indicate the current folder. `*` is to indicate all the items.
+
+- ### We use `du -sh *` for showing all of the folder's disk usage. And `du -sh .` shows us the total size of the current disk.
