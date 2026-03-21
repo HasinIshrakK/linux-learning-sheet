@@ -101,4 +101,19 @@ This is the combination of `-s` & `-h`. `-s` is to make *summary* and `-h` is to
 ### `.` & `*`
 `.` is to indicate the current folder. `*` is to indicate all the items.
 
+
 - ### We use `du -sh *` for showing all of the folder's disk usage. And `du -sh .` shows us the total size of the current disk.
+
+---
+
+### mkdir
+This command is to create a *directory* or folder. Obviously you need to name it. [Maybe this command also runs in *windows*].
+
+### touch
+This is to create a file.
+
+### code
+This is to open the asked file in *Visual Studio Code*. If you write `code .`, it will open the current directory in VS code.
+
+### rm
+This command is for deleting and refers to *remove*.
